@@ -2,9 +2,9 @@
 
 A beginner-friendly task manager built with HTML, CSS, and plain JavaScript. It uses Supabase's REST API to save tasks in a PostgreSQL table, so the list stays available after refreshing the page.
 
-**Student ID:** _add your Vistula student ID before submission_  
-**Repository:** `https://github.com/USERNAME/vistula-task-manager`  
-**Live application:** `https://USERNAME.github.io/vistula-task-manager/`
+**Student ID:** _72958_  
+**Repository:** `https://github.com/vistula-team-project-72958/vistula-task-manager`  
+**Live application:** `https://vistula-team-project-72958.github.io/vistula-task-manager/`
 
 ## Project files
 
