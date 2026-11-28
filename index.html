@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f6fb">
+    <meta name="description" content="A simple task manager powered by Supabase.">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="page-header">
+        <div>
+          <p class="eyebrow">PERSONAL WORKSPACE</p>
+          <h1>Task Manager</h1>
+          <p class="intro">Keep your next steps clear, one task at a time.</p>
+        </div>
+        <div class="student-card" aria-label="Student information">
+          <span class="student-label">Vistula student ID</span>
+          <span id="student-id">72958</span>
+        </div>
+      </header>
+
+      <section class="workspace" aria-label="Task manager">
+        <section class="panel form-panel" aria-labelledby="form-heading">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">PLAN AHEAD</p>
+              <h2 id="form-heading">Create a task</h2>
+            </div>
+            <span class="heading-icon" aria-hidden="true">+</span>
+          </div>
+
+          <form id="task-form">
+            <label for="task-title">Task title <span aria-hidden="true">*</span></label>
+            <input id="task-title" name="title" type="text" maxlength="200" placeholder="e.g. Review lecture notes" required>
+
+            <label for="task-description">Description <span class="optional">(optional)</span></label>
+            <textarea id="task-description" name="description" rows="4" maxlength="2000" placeholder="Add a few helpful details..."></textarea>
+
+            <div class="form-actions">
+              <button id="task-submit" class="button button-primary" type="submit">Add task</button>
+              <button id="cancel-edit" class="button button-secondary" type="button" hidden>Cancel edit</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="panel list-panel" aria-labelledby="list-heading">
+          <div class="section-heading list-heading">
+            <div>
+              <p class="eyebrow">YOUR WORK</p>
+              <h2 id="list-heading">Tasks</h2>
+            </div>
+            <span id="task-count" class="task-count" aria-live="polite">0 tasks</span>
+          </div>
+          <p id="status-message" class="status-message" role="status" aria-live="polite"></p>
+          <div id="task-list" class="task-list" aria-live="polite" aria-busy="false"></div>
+        </section>
+      </section>
+
+      <footer class="page-footer">
+        <span>Tasks are saved to your Supabase database.</span>
+        <a id="contribution-link" href="contribution.html">Meet the contributor <span aria-hidden="true">→</span></a>
+      </footer>
+    </main>
+  </body>
+</html>
