@@ -69,7 +69,7 @@ Replace the instructional text inside the `student-id` element in `index.html` w
 1. Create a public GitHub repository named `vistula-task-manager` in your course account.
 2. Commit and push the project files to the repository's `main` branch.
 3. In repository Settings → Pages, publish from the `main` branch and the root (`/`) folder.
-4. Your application should then be available at `https://USERNAME.github.io/vistula-task-manager/`.
+4. Your application should then be available at `https://vistula-team-project-72958.github.io/vistula-task-manager/`.
 
 ## Team contribution files
 
